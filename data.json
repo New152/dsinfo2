@@ -1,0 +1,37 @@
+[
+  {
+    "marque": "Advil Dual Action with Acetaminophen, Travel BASIX",
+    "nom_generique": "IBUPROFEN, ACETAMINOPHEN TABLET, FILM COATED",
+    "fabricant": "Lil' Drug Store Products, Inc.",
+    "voie": "ORAL",
+    "usage": "Purposes Purposes Pain reliever Pain reliever"
+  },
+  {
+    "marque": "TYLENOL Extra Strength",
+    "nom_generique": "ACETAMINOPHEN",
+    "fabricant": "Kenvue Brands LLC",
+    "voie": "ORAL",
+    "usage": "Purpose Pain reliever/fever reducer"
+  },
+  {
+    "marque": "TRAMADOL HYDROCHLORIDE",
+    "nom_generique": "TRAMADOL HYDROCHLORIDE",
+    "fabricant": "Sun Pharmaceutical Industries, Inc.",
+    "voie": "ORAL",
+    "usage": "1 INDICATIONS AND USAGE Tramadol hydrochloride extended-release tablets are indicated for the management of severe and persistent pain that requires an opioi..."
+  },
+  {
+    "marque": "Ibuprofen Dye Free",
+    "nom_generique": "IBUPROFEN",
+    "fabricant": "CVS Pharmacy",
+    "voie": "ORAL",
+    "usage": "Purpose Pain reliever/fever reducer"
+  },
+  {
+    "marque": "Low Dose Aspirin",
+    "nom_generique": "ASPIRIN",
+    "fabricant": "P & L Development, LLC",
+    "voie": "ORAL",
+    "usage": "Purpose Pain reliever"
+  }
+]
